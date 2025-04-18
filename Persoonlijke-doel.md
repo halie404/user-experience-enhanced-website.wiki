@@ -1,4 +1,4 @@
-**Sprintdoel (voor mezelf):**
+**Sprintdoel (voor mezelf)**
 
 - Elke dag iets pushen maakt niet uit hoe klein
 
@@ -10,7 +10,7 @@
 
 - Dus: gewoon elke dag een commit doen, vooral voor mezelf 
 
-**Waarom ik dit doe:**
+**Waarom ik dit doe**
 
 - Ik zie m’n eigen proces vaak amper terug
 
@@ -28,13 +28,13 @@
 >
 > Elke dag wil ik iets pushen **_tijdens sprint 10,_** maakt niet uit hoe klein de aanpassing is:
 >
->  ### Week 1:
+>  ### Week 1
 > - [x] 17/04
 > - [ ] 18/04
 >
 >---
 >
->  ### Week 2:
+>  ### Week 2
 > - [ ] 21/04
 > - [ ] 22/04
 > - [ ] 23/04
@@ -43,7 +43,7 @@
 >
 >---
 >
->  ### Week 3:
+>  ### Week 3
 > - [ ] 05/05
 > - [ ] 06/05
 > - [ ] 07/05
