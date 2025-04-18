@@ -1,4 +1,4 @@
-## Reflectie – 17/04 + 18/04
+## Reflectie: week 1
 
 Ik kan er nu nog niet veel over zeggen, maar het helpt me enorm om dit voor mezelf te gamify.  
 Het motiveert me om elke dag iets af te vinken en hier bij te houden wat ik gedaan heb.  
